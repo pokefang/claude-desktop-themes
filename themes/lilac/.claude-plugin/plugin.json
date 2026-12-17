@@ -1,0 +1,10 @@
+{
+  "name": "lilac",
+  "version": "1.0.0",
+  "description": "Lilac: Soft violet-tinted surfaces with a bright violet accent. A theme for the Claude desktop app, by Design Buff.",
+  "author": {
+    "name": "Design Buff",
+    "url": "https://designbuff.co"
+  },
+  "license": "MIT"
+}

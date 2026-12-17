@@ -1,0 +1,10 @@
+{
+  "name": "amber-crt",
+  "version": "1.0.0",
+  "description": "Amber CRT: An amber phosphor terminal. Amber on black, monospace messages. Dark only. A theme for the Claude desktop app, by Design Buff.",
+  "author": {
+    "name": "Design Buff",
+    "url": "https://designbuff.co"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "claude-desktop-themes",
+  "owner": {
+    "name": "Design Buff LLC",
+    "url": "https://designbuff.co"
+  },
+  "metadata": {
+    "description": "Themes that reskin the Claude desktop app, by Design Buff."
+  },
+  "plugins": [
+    {
+      "name": "graphite",
+      "source": "./themes/graphite",
+      "description": "Graphite: Cool instrument grey with one orange pointer."
+    },
+    {
+      "name": "paper",
+      "source": "./themes/paper",
+      "description": "Paper: Warm cream pages and ink-blue accents, lamp-lit paper in dark."
+    },
+    {
+      "name": "harbor",
+      "source": "./themes/harbor",
+      "description": "Harbor: Misty blue-grey by day, deep sea navy by night, teal accent."
+    },
+    {
+      "name": "lilac",
+      "source": "./themes/lilac",
+      "description": "Lilac: Soft violet-tinted surfaces with a bright violet accent."
+    },
+    {
+      "name": "signal-crt",
+      "source": "./themes/signal-crt",
+      "description": "Signal CRT: A green phosphor terminal. Bright green on black, monospace messages. Dark only."
+    },
+    {
+      "name": "amber-crt",
+      "source": "./themes/amber-crt",
+      "description": "Amber CRT: An amber phosphor terminal. Amber on black, monospace messages. Dark only."
+    }
+  ]
+}

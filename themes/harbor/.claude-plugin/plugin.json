@@ -1,0 +1,10 @@
+{
+  "name": "harbor",
+  "version": "1.0.0",
+  "description": "Harbor: Misty blue-grey by day, deep sea navy by night, teal accent. A theme for the Claude desktop app, by Design Buff.",
+  "author": {
+    "name": "Design Buff",
+    "url": "https://designbuff.co"
+  },
+  "license": "MIT"
+}

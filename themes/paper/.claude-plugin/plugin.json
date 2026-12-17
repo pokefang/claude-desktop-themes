@@ -1,0 +1,10 @@
+{
+  "name": "paper",
+  "version": "1.0.0",
+  "description": "Paper: Warm cream pages and ink-blue accents, lamp-lit paper in dark. A theme for the Claude desktop app, by Design Buff.",
+  "author": {
+    "name": "Design Buff",
+    "url": "https://designbuff.co"
+  },
+  "license": "MIT"
+}
